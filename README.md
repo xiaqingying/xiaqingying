@@ -10,4 +10,4 @@
 xiaqingying/xiaqingying is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
-- 你好，我来自中国，想要提高自己的代码水平
+- 图灵派
